@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Text Summarizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Text Summarizer</h1>
+            <p>Get TL;DR, Key Facts, and ELI5 instantly.</p>
+        </header>
+        
+        <textarea id="textInput" placeholder="Paste your massive wall of text here..."></textarea>
+        <div class="controls">
+            <span id="charCount">0 characters (Min: 50)</span>
+            <button id="submitBtn" disabled>Summarize</button>
+        </div>
+
+        <div id="results" class="results-grid hidden">
+            <div class="card">
+                <h3>1-Sentence TL;DR</h3>
+                <div id="tldr-content" class="content"></div>
+            </div>
+            <div class="card">
+                <h3>Key Facts</h3>
+                <div id="bullets-content" class="content"></div>
+            </div>
+            <div class="card">
+                <h3>Explain Like I'm 5</h3>
+                <div id="eli5-content" class="content"></div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
